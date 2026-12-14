@@ -33,6 +33,7 @@ Click Launch builds websites and specializes in SEO, all of it, both regular SEO
 
 ## Pages
 - Home: https://getclicklaunch.com/
+- How it works: https://getclicklaunch.com/how-it-works/
 - Local SEO: https://getclicklaunch.com/local-seo/
 - Why is my business not showing up on Google: https://getclicklaunch.com/not-showing-up-on-google/
 - FAQ: https://getclicklaunch.com/faq.html
